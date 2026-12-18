@@ -1,0 +1,146 @@
+[
+  {
+    "folder": "leccion1_variables",
+    "source": "example/leccion1_variables/variables.go",
+    "command": "go run ./example/leccion1_variables",
+    "slug": "variables",
+    "title_es": "Variables y constantes",
+    "title_en": "Variables and constants"
+  },
+  {
+    "folder": "leccion2_types",
+    "source": "example/leccion2_types/types.go",
+    "command": "go run ./example/leccion2_types",
+    "slug": "types",
+    "title_es": "Tipos y conversiones",
+    "title_en": "Types and conversions"
+  },
+  {
+    "folder": "leccion3_functions",
+    "source": "example/leccion3_functions/functions.go",
+    "command": "go run ./example/leccion3_functions",
+    "slug": "functions",
+    "title_es": "Funciones y retornos",
+    "title_en": "Functions and return values"
+  },
+  {
+    "folder": "leccion4_control_flow",
+    "source": "example/leccion4_control_flow/control_flow.go",
+    "command": "go run ./example/leccion4_control_flow",
+    "slug": "control_flow",
+    "title_es": "Condiciones y bucles",
+    "title_en": "Conditions and loops"
+  },
+  {
+    "folder": "leccion5_arrays_slices",
+    "source": "example/leccion5_arrays_slices/arrays_slices.go",
+    "command": "go run ./example/leccion5_arrays_slices",
+    "slug": "arrays_slices",
+    "title_es": "Arrays y slices",
+    "title_en": "Arrays and slices"
+  },
+  {
+    "folder": "leccion6_maps",
+    "source": "example/leccion6_maps/maps.go",
+    "command": "go run ./example/leccion6_maps",
+    "slug": "maps",
+    "title_es": "Mapas y búsquedas",
+    "title_en": "Maps and lookups"
+  },
+  {
+    "folder": "leccion7_pointers",
+    "source": "example/leccion7_pointers/pointers.go",
+    "command": "go run ./example/leccion7_pointers",
+    "slug": "pointers",
+    "title_es": "Punteros y valores",
+    "title_en": "Pointers and values"
+  },
+  {
+    "folder": "leccion8_data_models",
+    "source": "example/leccion8_data_models/data_models.go",
+    "command": "go run ./example/leccion8_data_models",
+    "slug": "data_models",
+    "title_es": "Structs y métodos",
+    "title_en": "Structs and methods"
+  },
+  {
+    "folder": "leccion9_interfaces",
+    "source": "example/leccion9_interfaces/interfaces.go",
+    "command": "go run ./example/leccion9_interfaces",
+    "slug": "interfaces",
+    "title_es": "Interfaces",
+    "title_en": "Interfaces"
+  },
+  {
+    "folder": "leccion10_errors",
+    "source": "example/leccion10_errors/errors.go",
+    "command": "go run ./example/leccion10_errors",
+    "slug": "errors",
+    "title_es": "Errores explícitos",
+    "title_en": "Explicit errors"
+  },
+  {
+    "folder": "leccion11_packages",
+    "source": "example/leccion11_packages/packages.go",
+    "command": "go run ./example/leccion11_packages",
+    "slug": "packages",
+    "title_es": "Paquetes y módulos",
+    "title_en": "Packages and modules"
+  },
+  {
+    "folder": "leccion12_generics",
+    "source": "example/leccion12_generics/generics.go",
+    "command": "go run ./example/leccion12_generics",
+    "slug": "generics",
+    "title_es": "Genéricos",
+    "title_en": "Generics"
+  },
+  {
+    "folder": "leccion13_files",
+    "source": "example/leccion13_files/files.go",
+    "command": "go run ./example/leccion13_files",
+    "slug": "files",
+    "title_es": "Archivos y JSON",
+    "title_en": "Files and JSON"
+  },
+  {
+    "folder": "leccion14_defer",
+    "source": "example/leccion14_defer/defer.go",
+    "command": "go run ./example/leccion14_defer",
+    "slug": "defer",
+    "title_es": "Defer y limpieza",
+    "title_en": "Defer and cleanup"
+  },
+  {
+    "folder": "leccion15_concurrency",
+    "source": "example/leccion15_concurrency/concurrency.go",
+    "command": "go run ./example/leccion15_concurrency",
+    "slug": "concurrency",
+    "title_es": "Goroutines y canales",
+    "title_en": "Goroutines and channels"
+  },
+  {
+    "folder": "leccion16_testing",
+    "source": "example/leccion16_testing/testing.go",
+    "command": "go run ./example/leccion16_testing",
+    "slug": "testing",
+    "title_es": "Pruebas unitarias",
+    "title_en": "Unit tests"
+  },
+  {
+    "folder": "leccion17_areas",
+    "source": "example/leccion17_areas/areas.go",
+    "command": "go run ./example/leccion17_areas",
+    "slug": "areas",
+    "title_es": "Áreas con menú y validación",
+    "title_en": "Areas with a menu and validation"
+  },
+  {
+    "folder": "leccion18_oop_composition",
+    "source": "example/leccion18_oop_composition/oop_composition.go",
+    "command": "go run ./example/leccion18_oop_composition",
+    "slug": "oop_composition",
+    "title_es": "OOP y composición",
+    "title_en": "OOP and composition"
+  }
+]
