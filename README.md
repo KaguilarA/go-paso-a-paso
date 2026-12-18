@@ -61,3 +61,7 @@ Solo usamos la biblioteca estándar. La lección 17 pide datos por terminal y va
 
 El verificador `python tools/verify.py` requiere Python 3.10+; es opcional para ejecutar Go. `go test ./...` y `go vet ./...` solo requieren Go.
 
+
+## Memoria y recursos
+
+[Garbage collector y limpieza de memoria](MEMORIA.md) explica qué hace el runtime y qué debes liberar explícitamente.

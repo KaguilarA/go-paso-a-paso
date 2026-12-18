@@ -61,3 +61,7 @@ Only the standard library is used. Lesson 17 requests terminal input and validat
 
 The `python tools/verify.py` helper requires Python 3.10+; it is optional for running Go. `go test ./...` and `go vet ./...` only require Go.
 
+
+## Memory and resources
+
+[Garbage collection and memory cleanup](MEMORY.en.md) explains what the runtime does and what you must release explicitly.
