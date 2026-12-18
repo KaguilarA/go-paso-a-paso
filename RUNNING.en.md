@@ -35,6 +35,8 @@ Lesson 17 requests a choice from 1–4 and positive dimensions in meters. Use a 
 
 Go ignores filenames starting with `_`, so source is named `variables.go`, not `_variables.go`. Folders keep their `leccion1_variables` order. `go.mod` defines the module.
 
+The `python tools/verify.py` helper requires Python 3.10+; it is optional for running Go. `go test ./...` and `go vet ./...` only require Go.
+
 ```sh
 go test ./...
 go vet ./...

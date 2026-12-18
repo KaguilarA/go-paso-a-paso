@@ -35,6 +35,8 @@ La lección 17 pide opción 1–4 y medidas positivas en metros. Usa punto decim
 
 Go ignora archivos cuyo nombre empieza por `_`; por eso el código se llama `variables.go`, no `_variables.go`. Las carpetas conservan el orden `leccion1_variables`. `go.mod` define el módulo.
 
+El verificador `python tools/verify.py` requiere Python 3.10+; es opcional para ejecutar Go. `go test ./...` y `go vet ./...` solo requieren Go.
+
 ```sh
 go test ./...
 go vet ./...

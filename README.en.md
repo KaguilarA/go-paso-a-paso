@@ -58,3 +58,6 @@ Only the standard library is used. Lesson 17 requests terminal input and validat
 ## Object orientation
 
 [OOP and composition](example/leccion18_oop_composition/oop_composition.en.md) explains encapsulation, polymorphism, and composition with language-specific examples and limitations.
+
+The `python tools/verify.py` helper requires Python 3.10+; it is optional for running Go. `go test ./...` and `go vet ./...` only require Go.
+

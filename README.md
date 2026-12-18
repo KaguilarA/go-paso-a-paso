@@ -58,3 +58,6 @@ Solo usamos la biblioteca estándar. La lección 17 pide datos por terminal y va
 ## Orientación a objetos
 
 [OOP y composición](example/leccion18_oop_composition/oop_composition.md) explica encapsulación, polimorfismo y composición, con ejemplos y límites propios del lenguaje.
+
+El verificador `python tools/verify.py` requiere Python 3.10+; es opcional para ejecutar Go. `go test ./...` y `go vet ./...` solo requieren Go.
+
